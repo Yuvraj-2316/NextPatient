@@ -1,3 +1,5 @@
 node_modules/
 .env
 *.log
+API_TESTING.md
+API_ENDPOINTS_LIVE.md
