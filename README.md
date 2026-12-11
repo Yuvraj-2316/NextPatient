@@ -4,7 +4,7 @@ NextPatient is a smart front-desk tool for clinics. Patients' self-reported symp
 
 > ⚠️ **Non-diagnostic disclaimer:** NextPatient does not diagnose medical conditions. It is an educational tool that decides waiting-room order from self-reported symptoms, severity, duration and risk factors. It is not a substitute for professional medical judgment.
 
-**Live demo:** Frontend `<frontend-url>` · API `<render-url>/api/health`
+**Live demo:** Frontend `https://next-patient-fork.vercel.app/` 
 
 ---
 
